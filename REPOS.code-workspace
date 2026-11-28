@@ -1,8 +1,7 @@
 {
-	"folders": [
-		{
-			"path": "REPOS"
-		}
-	],
-	"settings": {}
+    "folders": [
+        {
+            "path": "REPOS"
+        }
+    ]
 }
